@@ -1,0 +1,36 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-image:url("library.avif");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.login{
+    width: 350px;
+    height:500px;
+    padding-top: 40px;
+    padding-left: 20px;
+    padding-bottom: 50px;
+    padding-right: 20px;
+    text-align: center;
+    background-color:rgba(235, 235, 235, 0.6);
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+input, button {
+     padding: 10px;
+     margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #4b1a1a;
+    border-radius: 6px;
+}
+button{
+    width:200px;
+    background-color: #4b1a1a;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    cursor: pointer;
+}

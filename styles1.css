@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  background: url('library.avif');
+  background-size: cover;
+}
+
+header {
+  background-color: rgba(75,26,26, 0.8); 
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+}
+.welcome{
+  height: 300px;
+  padding: 30px;
+}
+main .overlay {
+  background-color: rgba(255, 255, 255, 0.85); 
+  min-height: calc(100vh - 70px);
+  padding: 20px;
+}
+
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  padding: 30px;
+  width: 300px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 2px 5px rgba(155, 17, 17, 0.1);
+}
+.card h3 {
+  color: #4b1a1a;
+}
+
+.card p {
+  font-size: 20px;
+  margin: 10px 0 0 0;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 5px 15px #4b1a1a;
+}
+
+table {
+  margin:auto;
+  text-align: center;
+ width: 80%;
+ border: 1px solid #4b1a1a;
+ 
+}
+
+th, td {
+ padding: 8px;
+ text-align: center;
+}
+
+th {
+  color: #f1f1f1;
+ background-color: rgba(75, 26, 26, 0.9);
+}
+
+tr:nth-child(even) {
+ background-color: rgb(192, 183, 183,0.2); /* Stripes the rows for readability */
+}
+
+tr:hover {
+ background-color: #f1f1f1; /* Highlights the row when hovered over */
+}
+
+.contact-card {
+ background-color: rgba(109, 77, 77, 0.3);
+ padding: 20px;
+ border-radius: 8px;
+ box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ width: 300px;
+ margin:auto;
+ text-align: center;
+}
+
+.contact-card h2 {
+ color: #333;
+ margin-top: 0;
+}
+
+.contact-card .contact-item {
+ margin-bottom: 10px;
+}
